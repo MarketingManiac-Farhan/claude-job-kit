@@ -1,0 +1,52 @@
+
+examples/bad-cv.docx  [UK]
+  note: possible US spellings ['organization', 'organize']: use British spelling unless it is a proper noun (e.g. World Health Organization)
+  note: 4 bullets, 0% contain a number
+  note: JD vocabulary coverage: 8/28 frequent terms present (29%)
+  [fix] contact: no email found in extractable text (many parsers may miss headers and footers)
+  [fix] contact: no phone number found in extractable text
+  [fix] contact: contact details live in the DOCX header/footer; move them into the body (Workday may miss headers)
+  [fix] headings: no standard 'summary' heading found on its own line (use one of: personal statement, profile, summary)
+  [fix] structure: 1 table(s) in DOCX; tables fragment in Workday/Taleo parsers
+  [fix] dates: mixed formats ['Month YYYY', 'MM/YYYY']; pick one (Month YYYY recommended) so employment periods parse correctly
+  [fix] layout: page size is Letter; UK employers expect A4
+  [fix] copy: filler phrases ['results-driven', 'team player', 'responsible for', 'duties included', 'references available on request']; replace with specific, evidenced statements
+  [fix] copy: only 0% of bullets are quantified; target 60%+ (XYZ formula: accomplished X, measured by Y, by doing Z)
+  [fix] copy: 4 bullet(s) open with duty language ('responsible for', 'helped'); open with a strong verb and an outcome
+  [fix] jd: frequent job-description terms absent from CV: ['manager', 'saas', 'freelance', 'search', 'console', 'hubspot', 'remote', 'strategy', 'build', 'editorial', 'grow', 'traffic', 'manage', 'report', 'performance'] (use the employer's exact vocabulary once, in a real sentence, only where true)
+
+11 finding(s). Fix and re-run.
+exit=2
+
+examples/bad-cv.pdf  [UK]
+  note: 1 page(s), 84 words
+  note: possible US spellings ['organization', 'organize']: use British spelling unless it is a proper noun (e.g. World Health Organization)
+  note: 4 bullets, 0% contain a number
+  note: JD vocabulary coverage: 8/28 frequent terms present (29%)
+  [fix] headings: no standard 'summary' heading found on its own line (use one of: personal statement, profile, summary)
+  [fix] dates: mixed formats ['Month YYYY', 'MM/YYYY']; pick one (Month YYYY recommended) so employment periods parse correctly
+  [fix] layout: page size is Letter; UK employers expect A4
+  [fix] copy: filler phrases ['results-driven', 'team player', 'responsible for', 'duties included', 'references available on request']; replace with specific, evidenced statements
+  [fix] copy: only 0% of bullets are quantified; target 60%+ (XYZ formula: accomplished X, measured by Y, by doing Z)
+  [fix] copy: 4 bullet(s) open with duty language ('responsible for', 'helped'); open with a strong verb and an outcome
+  [fix] jd: frequent job-description terms absent from CV: ['manager', 'saas', 'freelance', 'search', 'console', 'hubspot', 'remote', 'strategy', 'build', 'editorial', 'grow', 'traffic', 'manage', 'report', 'performance'] (use the employer's exact vocabulary once, in a real sentence, only where true)
+
+7 finding(s). Fix and re-run.
+exit=2
+
+examples/good-cv.docx  [UK]
+  note: 8 bullets, 100% contain a number
+  note: JD vocabulary coverage: 24/28 frequent terms present (86%)
+  note: JD terms not used (fine if untrue for you): ['remote', 'build', 'grow', 'traffic']
+
+PASS: no structural or copy findings
+exit=0
+
+examples/good-cv.pdf  [UK]
+  note: 1 page(s), 304 words
+  note: 8 bullets, 100% contain a number
+  note: JD vocabulary coverage: 24/28 frequent terms present (86%)
+  note: JD terms not used (fine if untrue for you): ['remote', 'build', 'grow', 'traffic']
+
+PASS: no structural or copy findings
+exit=0
