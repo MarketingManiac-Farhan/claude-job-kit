@@ -18,7 +18,7 @@ No paywall, no email gate, no "comment JOB and I'll DM you the link". It's all h
 
 ## See the checker work
 
-Same fictional candidate, before and after cv-architect, checked as both DOCX and PDF. Files are in [`examples/`](examples/).
+A fictional test CV with common mistakes, then the same candidate rewritten with cv-architect (the rewrite adds results a real candidate would supply). Checked as both DOCX and PDF. Files are in [`examples/`](examples/).
 
 ```text
 examples/bad-cv.docx  [UK]
