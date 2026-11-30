@@ -57,7 +57,7 @@ Full output: [`examples/checker-output.txt`](examples/checker-output.txt).
 
 ### Claude Code
 ```bash
-git clone https://github.com/MarketingMainac-Farhan/claude-job-kit.git
+git clone https://github.com/MarketingManiac-Farhan/claude-job-kit.git
 mkdir -p ~/.claude/skills
 cp -r claude-job-kit/skills/* ~/.claude/skills/
 ```
