@@ -1,5 +1,7 @@
 # claude-job-kit
 
+![Same CV checked before and after: 11 findings, then a clean pass](assets/hero.png)
+
 **Paste a job posting into Claude. Get a go/no-go score, a scam check, a CV that parses in Workday, and a 2-minute Loom script.** Works in claude.ai with no terminal, and in Claude Code.
 
 No paywall, no email gate, no "comment JOB and I'll DM you the link". It's all here, MIT licensed.
@@ -70,6 +72,8 @@ pip install -r requirements.txt   # python-docx, for .docx files
 python3 skills/cv-architect/scripts/cv_check.py your-cv.pdf --jd job.txt --market uk
 ```
 Exit code 0 means pass, 2 means there are findings to fix.
+
+Regression tests (they rebuild the edge cases our reviewers found, such as Word's own list bullets and PDF bullets that wrap): `python3 tests/test_cv_check.py`
 
 ## A typical run
 
