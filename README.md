@@ -85,6 +85,7 @@ Regression tests (they rebuild the edge cases our reviewers found, such as Word'
 ## More from the same set
 
 - [claude-design-director](https://github.com/MarketingManiac-Farhan/claude-design-director): website design direction where every choice cites a source, with offline checks for the look of AI-made sites
+- [claude-ux-laws-audit](https://github.com/MarketingManiac-Farhan/claude-ux-laws-audit): a screen-by-screen UX audit against nine UX laws as the research states them, with a code pre-scan
 - [claude-shopify-geo-skills](https://github.com/MarketingManiac-Farhan/claude-shopify-geo-skills): Shopify blog articles AI answer engines can quote
 - [claude-seo-content-skills](https://github.com/MarketingManiac-Farhan/claude-seo-content-skills): monthly SEO content strategy, writing and client reports from Search Console data
 - [claude-authority-stack](https://github.com/MarketingManiac-Farhan/claude-authority-stack): off-page SEO trackers and schema templates
